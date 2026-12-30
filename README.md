@@ -15,9 +15,9 @@ I work at the intersection of customer discovery, product strategy and technical
 
 ## Core capabilities
 
-- Product discovery, roadmaps, prioritisation and Agile delivery
-- Product requirements, business analysis, acceptance criteria, UAT and release validation
-- Customer research, commercial strategy and product analytics
+- Product discovery, prioritisation, roadmaps and requirements
+- Acceptance criteria, hands-on testing and release-readiness checks
+- Customer research and commercial decision-making
 - Technical collaboration using GitHub, Supabase and Cloudflare
 - Currently strengthening my practical SQL and data analysis capabilities
 
