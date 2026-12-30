@@ -1,4 +1,4 @@
-# Oluwafayobami (Ayobami) Aiyegbusi
+# Ayobami (Oluwafayobami) Aiyegbusi
 
 **Product Manager | B2B SaaS | Digital Products | Commercial Strategy**
 
